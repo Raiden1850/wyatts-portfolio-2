@@ -1,0 +1,26 @@
+
+{
+  "name": "wyatts-portfolio-2",
+  "version": "1.0.0",
+  "description": "Wyatt's Full-Stack Professional Portfolio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "full-stack",
+    "computer-science",
+    "cybersecurity"
+  ],
+  "author": "Wyatt",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
