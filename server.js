@@ -21,6 +21,7 @@ if (!process.env.MONGODB_URI || !process.env.SESSION_SECRET) {
 
 // Security headers
 app.use(helmet());
+app.set("trust proxy", 1);
 
 // Request parsing with size limits
 app.use(express.json({ limit: "10kb" }));
