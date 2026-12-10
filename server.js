@@ -66,7 +66,7 @@ mongoose.connect(process.env.MONGODB_URI)
     .then(() => {
         console.log("Connected to MongoDB Atlas!");
 
-        app.listen(PORT, () => {
+        app.listen(PORT, "0.0.0.0", () => {
             console.log(`Server running at http://localhost:${PORT}`);
         });
     })
