@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wyatt Dennison - Computer Science and Cybersecurity Portfolio">
+    <title>Wyatt Dennison | Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#" class="logo">WD<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Computer Science & Cybersecurity</p>
+                <h1>Building technology.<br>
+                    <span>Solving problems.</span>
+                </h1>
+                <p class="hero-description">
+                    Welcome to my portfolio. Explore my projects,
+                    technical interests, and development journey.
+                </p>
+                <a href="#projects" class="primary-button">
+                    Explore My Work
+                </a>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">Introduction</p>
+                <h2>About Me</h2>
+            </div>
+            <p class="section-description">
+                I'm a Computer Science and Cybersecurity student
+                interested in software development, networking,
+                hardware projects, and technology.
+            </p>
+        </section>
+
+        <section class="section skills-section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">What I Work With</p>
+                <h2>Technical Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3>Programming</h3>
+                    <p>JavaScript, Python, HTML, CSS</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Systems</h3>
+                    <p>Linux, Windows, Servers</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Networking</h3>
+                    <p>Networking, IoT, Home Assistant</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Cybersecurity</h3>
+                    <p>Security fundamentals and system administration</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">Selected Work</p>
+                <h2>Featured Projects</h2>
+            </div>
+            <div class="projects-grid" id="projects-container">
+                <p class="loading-message">Loading projects...</p>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">Get In Touch</p>
+                <h2>Contact Me</h2>
+            </div>
+
+            <form id="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name"
+                       required maxlength="80">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email"
+                       required maxlength="254">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message"
+                          required minlength="10"
+                          maxlength="2000"></textarea>
+
+                <button type="submit" class="primary-button">
+                    Send Message
+                </button>
+
+                <p id="contact-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year"></span> Wyatt Dennison.
+           All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

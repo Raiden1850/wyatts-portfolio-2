@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin dashboard for Wyatt's Portfolio.">
+    <title>Admin Dashboard | Wyatt's Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/admin/admin.css">
+    <script src="/admin/dashboard.js" defer></script>
+</head>
+<body class="admin-body">
+
+    <header class="admin-header">
+        <div class="admin-header-content">
+            <div>
+                <h1>Portfolio Administration</h1>
+                <p>Manage projects and contact messages.</p>
+            </div>
+
+            <div class="admin-header-actions">
+                <a href="/" class="admin-back-link">View Portfolio</a>
+                <button id="logout-button" class="primary-button">
+                    Log Out
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="admin-dashboard">
+
+        <section class="admin-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Manage Projects</h2>
+                    <p>Add, edit, and remove portfolio projects.</p>
+                </div>
+
+                <button id="add-project-button" class="primary-button">
+                    Add Project
+                </button>
+            </div>
+
+            <p id="project-status" role="status" aria-live="polite"></p>
+
+            <div id="admin-projects" class="admin-projects">
+                <p>Loading projects...</p>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Contact Messages</h2>
+                    <p>Messages submitted by portfolio visitors.</p>
+                </div>
+
+                <button id="refresh-messages-button" class="primary-button">
+                    Refresh Messages
+                </button>
+            </div>
+
+            <p id="message-status" role="status" aria-live="polite"></p>
+
+            <div id="admin-messages" class="admin-messages">
+                <p>Loading messages...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Project editor dialog -->
+    <dialog id="project-dialog">
+        <form id="project-form">
+            <h2 id="project-dialog-title">Add Project</h2>
+
+            <label for="project-title">Project Title</label>
+            <input
+                type="text"
+                id="project-title"
+                name="title"
+                maxlength="100"
+                required
+            >
+
+            <label for="project-description">Description</label>
+            <textarea
+                id="project-description"
+                name="description"
+                rows="5"
+                maxlength="2000"
+                required
+            ></textarea>
+
+            <label for="project-technologies">
+                Technologies (separate with commas)
+            </label>
+            <input
+                type="text"
+                id="project-technologies"
+                name="technologies"
+                required
+            >
+
+            <label for="project-category">Category</label>
+            <input
+                type="text"
+                id="project-category"
+                name="category"
+                maxlength="100"
+                required
+            >
+
+            <p id="project-form-status" role="status" aria-live="polite"></p>
+
+            <div class="dialog-actions">
+                <button type="button" id="cancel-project-button">
+                    Cancel
+                </button>
+
+                <button type="submit" class="primary-button">
+                    Save Project
+                </button>
+            </div>
+        </form>
+    </dialog>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Administrator login for Wyatt's Portfolio.">
+    <title>Admin Login | Wyatt's Portfolio</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/admin/admin.css">
+    <script src="/admin/login.js" defer></script>
+</head>
+<body class="admin-body">
+
+    <main class="login-container">
+        <section class="login-card">
+            <a href="/" class="admin-back-link">&larr; Back to Portfolio</a>
+
+            <h1>Administrator Login</h1>
+            <p>Sign in to manage your portfolio.</p>
+
+            <form id="login-form">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    autocomplete="username"
+                    maxlength="50"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" class="primary-button">
+                    Sign In
+                </button>
+
+                <p id="login-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
